@@ -1,5 +1,5 @@
 ## wemmbu
-<!--
+<!--<img width="735" height="490" alt="download" src="https://github.com/user-attachments/assets/f2f6d3c9-fa36-41c4-8b2e-92639e920344" />
 **nainaska/nainaska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
