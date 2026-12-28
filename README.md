@@ -1,10 +1,10 @@
 ## i like mei mei⚡
-<img width="735" height="490" alt="download" src="https://github.com/user-attachments/assets/6bec7e3b-e7ee-4d55-81db-ccee64e65cc0" />
 <!--
 **nainaska/nainaska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 <img width="736" height="414" alt="wemmbu banner remake  _  ftu with credit" src="https://github.com/user-attachments/assets/627223ca-86d3-47fb-964d-d6a80062d41e" />
+
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
