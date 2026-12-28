@@ -1,4 +1,4 @@
-## Hi there 👋
+## i like mei mei
 <img width="735" height="490" alt="download" src="https://github.com/user-attachments/assets/6bec7e3b-e7ee-4d55-81db-ccee64e65cc0" />
 <!--
 **nainaska/nainaska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
