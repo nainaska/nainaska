@@ -1,7 +1,7 @@
-## i like mei mei⚡
+## wemmbu
 <!--
 **nainaska/nainaska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+<img width="736" height="414" alt="wemmbu banner remake  _  ftu with credit" src="https://github.com/user-attachments/assets/627223ca-86d3-47fb-964d-d6a80062d41e" />
 Here are some ideas to get you started:
 <img width="736" height="414" alt="wemmbu banner remake  _  ftu with credit" src="https://github.com/user-attachments/assets/627223ca-86d3-47fb-964d-d6a80062d41e" />
 
